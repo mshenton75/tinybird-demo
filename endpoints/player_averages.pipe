@@ -1,0 +1,10 @@
+DESCRIPTION > 
+    Returns the average for a given stat and player 
+
+NODE data 
+SQL > 
+    %
+    SELECT AVG({{ column(stat, 'points') }}) as {{ symbol(stat) }} from nba_data
+    where player_name = {{ String(player_name, required=True) }}
+
+TYPE ENDPOINT

@@ -1,0 +1,19 @@
+DESCRIPTION > 
+    Simple NBA Box score data from the 2024-25 season
+
+SCHEMA > 
+    `player_name` String,
+    `team` String,
+    `opponent` String,
+    `result` String, 
+    `minutes` Float32,
+    `field_goals` Int8,
+    `field_goal_attempts` Int8,
+    `rebounds` Int8,
+    `assists` Int8,
+    `steals` Int8,
+    `points` Int8, 
+    `date` Date,
+
+ENGINE "MergeTree"
+ENGINE_SORTING_KEY "player_name, team"

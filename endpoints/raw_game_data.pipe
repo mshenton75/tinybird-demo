@@ -1,0 +1,16 @@
+DESCRIPTION > 
+    Returns raw game data for a given player and/or team
+
+NODE data 
+SQL > 
+    %
+    SELECT * from nba_data
+    where true 
+    {% if defined(team) %}
+        AND team = {{ team }}
+    {% end %}
+    {% if defined(player_name) %}
+        AND player_name = {{ player_name }}
+    {% end %}
+
+TYPE ENDPOINT
